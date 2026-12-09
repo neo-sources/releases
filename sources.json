@@ -17,9 +17,10 @@
     {
       "id": "ani.saikou.neo.extension.gotaku",
       "name": "Gotaku",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "api": 4,
-      "apk": "https://github.com/neo-sources/releases/releases/download/d245685d4170-v0.2.0/d245685d4170.apk"
+      "apk": "https://github.com/neo-sources/releases/releases/download/d245685d4170-v0.2.1/d245685d4170.apk",
+      "icon": "https://github.com/neo-sources/releases/releases/download/d245685d4170-v0.2.1/d245685d4170.png"
     }
   ]
 }
