@@ -3,9 +3,10 @@
     {
       "id": "ani.saikou.neo.extension.anikoto",
       "name": "Anikoto",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "api": 4,
-      "apk": "https://github.com/neo-sources/releases/releases/download/67f981a64779-v0.2.0/67f981a64779.apk"
+      "apk": "https://github.com/neo-sources/releases/releases/download/67f981a64779-v0.2.1/67f981a64779.apk",
+      "icon": "https://github.com/neo-sources/releases/releases/download/67f981a64779-v0.2.1/67f981a64779.png"
     },
     {
       "id": "ani.saikou.neo.extension.animepahe",
