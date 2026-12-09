@@ -11,9 +11,10 @@
     {
       "id": "ani.saikou.neo.extension.animepahe",
       "name": "AnimePahe",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "api": 4,
-      "apk": "https://github.com/neo-sources/releases/releases/download/a46f3ea9470e-v0.2.0/a46f3ea9470e.apk"
+      "apk": "https://github.com/neo-sources/releases/releases/download/a46f3ea9470e-v0.2.1/a46f3ea9470e.apk",
+      "icon": "https://github.com/neo-sources/releases/releases/download/a46f3ea9470e-v0.2.1/a46f3ea9470e.png"
     },
     {
       "id": "ani.saikou.neo.extension.gotaku",
